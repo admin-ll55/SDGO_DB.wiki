@@ -6,3 +6,4 @@
 GRANT USAGE ON *.* TO 'sdgo_user'@'localhost' IDENTIFIED BY 'abcd';
 GRANT SELECT ON `sdgo`.* TO 'sdgo_user'@'localhost';
 ```
+5. Open ```http://localhost/sdgo/search_v2``` via web browser.
