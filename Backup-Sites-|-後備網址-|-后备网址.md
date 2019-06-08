@@ -1,7 +1,7 @@
-* http://sdgo2018.rf.gd
-* http://sdgo.unaux.com
-* http://sdgo.byethost7.com
-* http://sdgo.byethost13.com
-* http://cfo.rf.gd
-* http://cfo.ezyro.com
-* http://cfo.unaux.com
+* sdgo2018.rf.gd [](https://img.shields.io/website/http/sdgo2018.rf.gd.svg?down_color=red&down_message=down&up_color=green&up_message=up&label=)
+* sdgo.unaux.com [](https://img.shields.io/website/http/sdgo.unaux.com.svg?down_color=red&down_message=down&up_color=green&up_message=up&label=)
+* sdgo.byethost7.com [](https://img.shields.io/website/http/sdgo.byethost7.com.svg?down_color=red&down_message=down&up_color=green&up_message=up&label=)
+* sdgo.byethost13.com [](https://img.shields.io/website/http/sdgo.byethost13.com.svg?down_color=red&down_message=down&up_color=green&up_message=up&label=)
+* cfo.rf.gd [](https://img.shields.io/website/http/cfo.rf.gd.svg?down_color=red&down_message=down&up_color=green&up_message=up&label=)
+* cfo.ezyro.com [](https://img.shields.io/website/http/cfo.ezyro.com.svg?down_color=red&down_message=down&up_color=green&up_message=up&label=)
+* cfo.unaux.com [](https://img.shields.io/website/http/cfo.unaux.com.svg?down_color=red&down_message=down&up_color=green&up_message=up&label=)
