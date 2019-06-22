@@ -1,1 +1,8 @@
+* http://sdgo2018.rf.gd ![](https://img.shields.io/website/http/sdgo2018.rf.gd.svg?down_color=red&down_message=down&up_color=green&up_message=up&label=)
+* http://sdgo.unaux.com ![](https://img.shields.io/website/http/sdgo.unaux.com.svg?down_color=red&down_message=down&up_color=green&up_message=up&label=)
+* http://sdgo.byethost7.com ![](https://img.shields.io/website/http/sdgo.byethost7.com.svg?down_color=red&down_message=down&up_color=green&up_message=up&label=)
+* http://sdgo.byethost13.com ![](https://img.shields.io/website/http/sdgo.byethost13.com.svg?down_color=red&down_message=down&up_color=green&up_message=up&label=)
+* http://cfo.rf.gd ![](https://img.shields.io/website/http/cfo.rf.gd.svg?down_color=red&down_message=down&up_color=green&up_message=up&label=)
+* http://cfo.ezyro.com ![](https://img.shields.io/website/http/cfo.ezyro.com.svg?down_color=red&down_message=down&up_color=green&up_message=up&label=)
+* http://cfo.unaux.com ![](https://img.shields.io/website/http/cfo.unaux.com.svg?down_color=red&down_message=down&up_color=green&up_message=up&label=)
 * https://sdgo.herokuapp.com ![](https://img.shields.io/website/https/sdgo.herokuapp.com.svg?down_color=red&down_message=down&up_color=green&up_message=up&label=)
